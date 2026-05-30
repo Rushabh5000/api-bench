@@ -14,11 +14,22 @@
     "wrk",
     "autocannon",
     "ab",
-    "zero-dependencies"
+    "zero-dependencies",
+    "load testing",
+    "http benchmark",
+    "wrk alternative",
+    "ab alternative",
+    "autocannon alternative",
+    "requests per second",
+    "p99 latency",
+    "stress test",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/api-bench"

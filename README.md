@@ -1,5 +1,8 @@
 # api-bench
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Lightweight HTTP load benchmark CLI. RPS, p50/p90/p95/p99 latencies, status code breakdown. Zero dependencies.
 
 Unlike `wrk` (C binary, Unix), `ab` (Apache Bench, system install), or `autocannon` (npm + deps), `api-bench` runs anywhere Node.js does.
@@ -91,3 +94,19 @@ Status Codes
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`load testing` · `http benchmark` · `wrk alternative` · `ab alternative` · `autocannon alternative` · `requests per second` · `p99 latency` · `stress test` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>

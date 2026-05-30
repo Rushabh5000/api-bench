@@ -1,0 +1,26 @@
+{
+  "name": "api-bench",
+  "version": "1.0.0",
+  "description": "Lightweight HTTP load benchmark — RPS, p50/p95/p99 latencies, status code breakdown, zero dependencies",
+  "bin": {
+    "api-bench": "./bin/api-bench.js"
+  },
+  "keywords": [
+    "benchmark",
+    "load-test",
+    "http",
+    "performance",
+    "cli",
+    "wrk",
+    "autocannon",
+    "ab",
+    "zero-dependencies"
+  ],
+  "author": "Rushabh Shah",
+  "license": "MIT",
+  "engines": { "node": ">=14" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rushabh5000/api-bench"
+  }
+}

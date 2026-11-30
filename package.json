@@ -1,6 +1,6 @@
 {
   "name": "@lowdep/api-bench",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Lightweight HTTP load benchmark â€” RPS, p50/p95/p99 latencies, status code breakdown, zero dependencies",
   "bin": {
     "api-bench": "bin/api-bench.js"

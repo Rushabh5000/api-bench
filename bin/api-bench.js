@@ -4,7 +4,7 @@
 const http  = require('http');
 const https = require('https');
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.1';
 
 // ─── ANSI ─────────────────────────────────────────────────────────────────────
 const isTTY  = process.stdout.isTTY;

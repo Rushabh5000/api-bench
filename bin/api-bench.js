@@ -314,5 +314,5 @@ if (!asJson) {
     console.log();
   }
 
-  process.exit(r.errors > 0 ? 0 : 0); // benchmarks don't fail on errors by default
+  process.exit(0);
 })();

@@ -315,4 +315,9 @@ if (!asJson) {
   }
 
   process.exit(0);
-})();
+})().catch(err => {
+  console.error(red(`
+api-bench: ${err && err.message ? err.message : err}
+`));
+  process.exit(1);
+});
